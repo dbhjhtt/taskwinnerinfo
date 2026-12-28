@@ -1,0 +1,6 @@
+{
+  "name": "TakaVault — bKash Wallet Portal",
+  "description": "Digital wallet portal with official bKash Tokenized Checkout API integration, server-side payment verification, transaction ledger, and admin payment management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
